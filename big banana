@@ -1,0 +1,64 @@
+local main = Instance.new("ScreenGui")
+local main2 = Instance.new("Frame")
+local text1 = Instance.new("TextLabel")
+local button1 = Instance.new("TextButton")
+local UICorner = Instance.new("UICorner")
+local text2 = Instance.new("TextLabel")
+
+--Properties:
+
+main.Name = "main"
+main.Parent = game.CoreGui
+main.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
+
+main2.Name = "main 2"
+main2.Parent = main
+main2.BackgroundColor3 = Color3.fromRGB(36, 36, 36)
+main2.BorderColor3 = Color3.fromRGB(0, 0, 0)
+main2.BorderSizePixel = 0
+main2.Position = UDim2.new(0.474399149, 0, 0.507670879, 0)
+main2.Size = UDim2.new(0, 438, 0, 247)
+main.Active = true
+main.Draggable = true
+
+text1.Name = "text1"
+text1.Parent = main2
+text1.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+text1.BackgroundTransparency = 1.000
+text1.BorderColor3 = Color3.fromRGB(0, 0, 0)
+text1.BorderSizePixel = 0
+text1.Position = UDim2.new(0.27167207, 0, 0.0809716582, 0)
+text1.Size = UDim2.new(0, 200, 0, 44)
+text1.Font = Enum.Font.FredokaOne
+text1.Text = "Paint FPS Killer"
+text1.TextColor3 = Color3.fromRGB(255, 255, 255)
+text1.TextSize = 50.000
+
+button1.Name = "button1"
+button1.Parent = main2
+button1.BackgroundColor3 = Color3.fromRGB(68, 68, 68)
+button1.BorderColor3 = Color3.fromRGB(0, 0, 0)
+button1.BorderSizePixel = 0
+button1.Position = UDim2.new(0.0991146863, 0, 0.308816761, 0)
+button1.Size = UDim2.new(0, 331, 0, 93)
+button1.Font = Enum.Font.FredokaOne
+button1.Text = "Enable FPS Killer (Must have Paintball Gun"
+button1.TextColor3 = Color3.fromRGB(255, 255, 255)
+button1.TextScaled = true
+button1.TextSize = 14.000
+button1.TextWrapped = true
+
+UICorner.Parent = button1
+
+text2.Name = "text2"
+text2.Parent = main2
+text2.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+text2.BackgroundTransparency = 1.000
+text2.BorderColor3 = Color3.fromRGB(0, 0, 0)
+text2.BorderSizePixel = 0
+text2.Position = UDim2.new(0.228310496, 0, 0.732793391, 0)
+text2.Size = UDim2.new(0, 200, 0, 50)
+text2.Font = Enum.Font.PermanentMarker
+text2.Text = "By infinblox"
+text2.TextColor3 = Color3.fromRGB(255, 255, 255)
+text2.TextSize = 50.000
